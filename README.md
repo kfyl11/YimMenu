@@ -1,4 +1,5 @@
 # Yim Menu for GTA V
+<img width="1920" height="1080" alt="изображение" src="https://github.com/user-attachments/assets/e2508734-9394-4d99-9a42-f370821d77e6" />
 
 Yim Menu is a feature-rich and customizable menu for GTA Online Legacy & Enhanced.
 
@@ -41,6 +42,7 @@ Contributions, suggestions, and bug reports are welcome.
 ---
 
 Enjoy using Yim Menu and use it responsibly.
+
 
 
 
